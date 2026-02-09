@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Mask</title>
+    <link rel="stylesheet" href="styles/css/styles.css">
+</head>
+<body>
+    <h1>Email Masker</h1>
+    <div id="myForm">
+        <div class="form-group user-input">
+            <input type="email" id="email" placeholder="">
+            <label for="email">User Email</label>
+            <button onclick="maskEmail()" class="maskBtn">Generate Mask</button>
+        </div>
+        <div class="form-group mask">
+            <label for="maskedEmail">Masked Email:</label>
+            <span id="maskedEmail"></span>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
