@@ -6,17 +6,17 @@ body {
     height: 100vh;
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
+    align-items: center;
 }
 
 #myForm {
-    background-color: rgba(36, 53, 126, .842);
+    background-color: rgba(36, 53, 126, 0.842);
     margin-top: 1rem;
     padding: 1rem 2rem;
     border-radius: .4rem;
 
-    .form-group{
+    .form-group {
         margin: 1rem;
 
         &.user-input {
@@ -32,11 +32,11 @@ body {
                 cursor: pointer;
                 border-radius: .3rem;
             }
-
+    
             input {
-                padding: .3rem;
+                padding: .3rem .5rem;
                 position: relative;
-                background-color: transparent;
+                background: transparent;
                 outline: none;
                 border: 1px solid $accent-color;
                 border-radius: .3rem;
@@ -45,19 +45,22 @@ body {
                 &:not(:placeholder-shown) + label, &:focus + label {
                     transform: translate(.3rem, -1.2rem);
                 }
-
             }
-            
+
             label {
                 position: absolute;
-                transition: transform .4s ease-in-out;
+                transition: all .4s ease-in-out;
                 transform: translate(.8rem, .3rem);
             }
         }
-
-        span.mask {
-            padding: 0.3rem .5rem;
+        
+        span.mask{
+            padding: .3rem .5rem;
             width: 100%;
         }
+
+        // &:has(.mask) {
+        //     display: none;
+        // }
     }
 }
